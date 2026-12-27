@@ -1,0 +1,15 @@
+{
+  "name": "MediaPipe Pose Landmarker Full",
+  "version": "float16/1",
+  "sha256": "5134a3aad27a58b93da0088d431f366da362b44e3ccfbe3462b3827a839011b1",
+  "source": "https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_full/float16/1/pose_landmarker_full.task",
+  "license": "Apache-2.0",
+  "license_evidence": "https://storage.googleapis.com/mediapipe-assets/Model%20Card%20BlazePose%20GHUM%203D.pdf",
+  "runtime": "mediapipe==0.10.32",
+  "delegate": "CPU",
+  "running_mode": "VIDEO",
+  "num_poses": 2,
+  "detection_threshold": 0.5,
+  "pose_presence_threshold": 0.5,
+  "tracking_threshold": 0.5
+}
